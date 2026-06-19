@@ -1,0 +1,6 @@
+{
+  "name": "Deriv History Flash Cards",
+  "description": "An interactive, gamified learning platform covering milestones, leadership, culture, mission, and the AI Master Plan of Deriv.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
